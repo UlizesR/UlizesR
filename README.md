@@ -13,11 +13,13 @@ I am fascinated by the intersection of Computer Science, Mathematics, and Physic
 
 I enjoy working on projects that combine my interests, such as developing educational tools, simulations, and visualizations.
 
-
 ### GitHub Stats
-<a href="https://github.com/UlizesR/">
-  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api?username=UlizesR&show_icons=true&theme=algolia" alt="Uli's GitHub Stats" />
-</a>
-<a href="https://github.com/UlizesR/">
-  <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlizesR&layout=compact&theme=algolia" alt="Uli's Top Languages" />
-</a>
+
+<p align="center">
+  <a href="https://github.com/UlizesR/">
+    <img height="150" align="center" src="https://github-readme-stats.vercel.app/api?username=UlizesR&show_icons=true&theme=algolia" alt="Uli's GitHub Stats" />
+  </a>
+  <a href="https://github.com/UlizesR/">
+    <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlizesR&layout=compact&theme=algolia" alt="Uli's Top Languages" />
+  </a>
+</p>
