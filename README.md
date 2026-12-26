@@ -1,17 +1,22 @@
 <h1 align="center">👋 Hello There! I'm Uli</h1>
 
-# <p align="center">A senior in college pursuing a triple major in Computer Science, Mathematics, and Physics.</p>
-
 ### About Me
 
-I am fascinated by the intersection of Computer Science, Mathematics, and Physics. My academic journey and projects often revolve around:
+I like building low-level and math-heavy software across the areas that interest me most.
 
-- **Computational Physics:** Exploring numerical simulations and models to understand physical phenomena.
-- **Mathematics:** Delving into topics like differential geometry, topology, and manifolds.
-- **Computer Graphics:** Creating visual representations of complex mathematical and physical concepts.
-- **Low-level Programming:** Engaging in systems programming and hardware-related projects.
+**Areas of Interest:**
+- **Systems Programming** — VMs, compilers, and low-level runtimes
+- **Computer Graphics** — Rendering engines and visual simulations
+- **Hardware & Embedded Programming** — FPGAs, chip design, and bare-metal development
+- **Computational Mathematics & Physics** — Numerical solvers and physical modeling
 
-I enjoy working on projects that combine my interests, such as developing educational tools, simulations, and visualizations.
+I like to rock climb, read (books, web novels, manga/manwha/manhua/comics), draw or play piano on my down time.
+
+### Experience
+
+- **Undergraduate Research — Numerical Analysis:** Built and studied Delay Differential Equation (DDE) solvers.
+- **Undergraduate Research — Information Field Theory:** Worked on numerical implementations and applications of Quantum Field Theory and Statistical Mechanics.
+- **Software Engineering Intern — MulticoreWare:** Worked on a dynamic binary translator, building custom LLVM modules and translation units for the Android SDK.
 
 ### GitHub Stats
 
